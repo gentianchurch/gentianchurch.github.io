@@ -1,0 +1,34 @@
+{
+  "updated_from": "Bulletin for Sunday, November 22, 2026 (approved Nov 19)",
+  "this_sunday": {
+    "date": "2026-11-22",
+    "title": "Since You Have Enough...",
+    "passage": "Colossians 3:18–4:1",
+    "preacher": "Dylan Sanders",
+    "series": "Colossians"
+  },
+  "events": [
+    {
+      "id": "christmas-toy-drive-2026",
+      "title": "Christmas Toy Drive and Serve Day",
+      "when": "Toys collected starting Sunday, Nov 29 · Serve Day Saturday, Dec 19, 9 a.m.–about 2 p.m.",
+      "where": "Gentian, then the Columbus Baptist Association",
+      "audience": "Whole church",
+      "body": "Starting Sunday, Nov 29, bring toys to church for our Christmas Toy Drive, and we'll deliver every one to the Columbus Baptist Association for their Christmas Toy Shop. Then join us to serve at the Toy Shop on Saturday, Dec 19, from 9 a.m. to about 2 p.m.; lunch is provided.",
+      "contact": "Dylan Sanders",
+      "link": null,
+      "show_until": "2026-12-19"
+    },
+    {
+      "id": "youth-events-nov-dec-2026",
+      "title": "Upcoming Youth Events",
+      "when": "November and December",
+      "where": null,
+      "audience": "Students, grades 6–12",
+      "body": "Youth events are happening through November and December. Reach out for dates and details.",
+      "contact": "Anthony or Kenna Arrington",
+      "link": null,
+      "show_until": "2026-12-31"
+    }
+  ]
+}
