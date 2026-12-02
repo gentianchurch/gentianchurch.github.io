@@ -1,32 +1,38 @@
 {
-  "updated_from": "Bulletin for Sunday, November 22, 2026 (approved Nov 19)",
+  "updated_from": "Bulletin for Sunday 2026-11-29 (approved)",
   "this_sunday": {
-    "date": "2026-11-22",
-    "title": "Since You Have Enough...",
-    "passage": "Colossians 3:18–4:1",
-    "preacher": "Dylan Sanders",
-    "series": "Colossians"
+    "date": "2026-11-29",
+    "title": "Living on a Mission",
+    "passage": "Colossians 4:2-6",
+    "preacher": "Anthony Arrington",
+    "series": ""
   },
   "events": [
     {
-      "id": "christmas-toy-drive-2026",
+      "id": "christmas-toy-drive-and-serve-day-26",
       "title": "Christmas Toy Drive and Serve Day",
-      "when": "Toys collected starting Sunday, Nov 29 · Serve Day Saturday, Dec 19, 9 a.m.–about 2 p.m.",
-      "where": "Gentian, then the Columbus Baptist Association",
-      "audience": "Whole church",
-      "body": "Starting Sunday, Nov 29, bring toys to church for our Christmas Toy Drive, and we'll deliver every one to the Columbus Baptist Association for their Christmas Toy Shop. Then join us to serve at the Toy Shop on Saturday, Dec 19, from 9 a.m. to about 2 p.m.; lunch is provided.",
+      "when": "Starting Sunday, November 29, 2026",
+      "where": "Gentian for collection, the CBA for our serve day",
+      "audience": "Whole Church",
+      "body": "Starting Sunday, Nov 29, bring toys to church for our Christmas Toy Drive, and we’ll deliver every one to the Columbus Baptist Association for their Christmas Toy Shop. Then join us to serve at the Toy Shop on Saturday, Dec 19, from 9 a.m. to about 2 p.m.; lunch is provided.",
+      "respond": null,
       "contact": "Dylan Sanders",
+      "image": "img/announcements/christmas-toy-drive-and-serve-day-26.jpg",
+      "image_alt": "Graphic for Christmas Toy Drive and Serve Day",
       "link": null,
-      "show_until": "2026-12-19"
+      "show_until": "2026-12-13"
     },
     {
-      "id": "youth-events-nov-dec-2026",
+      "id": "upcoming-youth-events-21",
       "title": "Upcoming Youth Events",
-      "when": "November and December",
-      "where": null,
-      "audience": "Students, grades 6–12",
-      "body": "Youth events are happening through November and December. Reach out for dates and details.",
-      "contact": "Anthony or Kenna Arrington",
+      "when": "Multiple dates through December — see the flyer",
+      "where": "Mostly at church",
+      "audience": "Youth (6-12)",
+      "body": "This is a list of upcoming Youth Events.  Please reach out to Anthony or Kenna for any questions or further details.",
+      "respond": "No sign up needed",
+      "contact": "Anthony Arrington - text or call",
+      "image": "img/announcements/upcoming-youth-events-21.jpg",
+      "image_alt": "Graphic for Upcoming Youth Events",
       "link": null,
       "show_until": "2026-12-31"
     }
