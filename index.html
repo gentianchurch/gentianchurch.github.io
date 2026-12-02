@@ -153,11 +153,12 @@ if(b&&n){b.addEventListener('click',function(){var o=n.hidden;n.hidden=!o;b.setA
     const live = (data.events||[]).filter(e => { const [y,m,d]=e.show_until.split('-').map(Number); return new Date(y,m-1,d) >= today; });
     if (!live.length){ list.innerHTML = '<p class="empty">Nothing posted right now. Check back after Sunday.</p>'; return; }
     list.innerHTML = live.map(e => `
-      <article class="event">
+      <article class="event${e.image ? ' has-img' : ''}">
+        ${e.image ? `<a class="event-img" href="${esc(e.image)}"><img src="${esc(e.image)}" alt="${esc(e.image_alt || e.title)}" loading="lazy"></a>` : ''}
         <h3>${esc(e.title)}</h3>
         <p class="when">${esc(e.when)}</p>
         <p>${esc(e.body)}</p>
-        <p class="meta">${[e.where && 'Where: '+esc(e.where), e.audience && 'For: '+esc(e.audience), e.contact && 'Questions: '+esc(e.contact)].filter(Boolean).join('<br>')}</p>
+        <p class="meta">${[e.where && 'Where: '+esc(e.where), e.audience && 'For: '+esc(e.audience), e.respond && 'How to respond: '+esc(e.respond), e.contact && 'Questions: '+esc(e.contact)].filter(Boolean).join('<br>')}</p>
         ${e.link ? `<a class="pill" href="${esc(e.link)}">Sign up</a>` : ''}
       </article>`).join('');
   }

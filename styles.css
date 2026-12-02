@@ -109,6 +109,8 @@ section{padding-block:4.5rem}
 .event h3{font:800 1.25rem/1.15 var(--head)}
 .event .when{color:var(--blue);font-weight:700}
 .event .meta{font-size:.92rem;color:var(--muted)}
+.event-img{display:block;margin:-1.4rem -1.4rem .3rem;border-radius:12px 12px 0 0;overflow:hidden;background:var(--paper,#f4f1ea)}
+.event-img img{display:block;width:100%;height:auto;max-height:34rem;object-fit:contain}
 .empty{color:var(--muted)}
 
 /* gatherings */
