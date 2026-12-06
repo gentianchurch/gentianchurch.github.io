@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Watch Live | Gentian Baptist Church, Columbus GA</title>
+<meta name="description" content="Watch Gentian Baptist Church live every Sunday at 10:45 a.m., or catch up on recent sermons from our church in Columbus, Georgia.">
+<link rel="canonical" href="https://www.gentianchurch.org/watch.html">
+<meta name="theme-color" content="#2A643D">
+<link rel="apple-touch-icon" href="img/cross.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gentian Baptist Church">
+<meta property="og:title" content="Watch Live | Gentian Baptist Church, Columbus GA">
+<meta property="og:description" content="Watch Gentian Baptist Church live every Sunday at 10:45 a.m., or catch up on recent sermons from our church in Columbus, Georgia.">
+<meta property="og:url" content="https://www.gentianchurch.org/watch.html">
+<meta property="og:image" content="https://www.gentianchurch.org/img/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/cross.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;800;900&family=Montserrat:wght@300;500;600&family=Urbanist:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html"><img src="img/logo.png" alt="Gentian Baptist Church home"></a>
+    <nav class="links" aria-label="Main"><a href="visit.html">Visit</a><a href="about.html">About</a><a href="staff.html">Staff</a><a href="membership.html">Next Steps</a><a href="ministries.html">Ministries</a><a href="missions.html">Missions</a><a href="sermons.html">Sermons</a><a href="watch.html" aria-current="page">Watch</a><a href="give.html">Give</a></nav>
+    <div class="row" style="align-items:center">
+      <a class="pill solid head-cta" href="visit.html">Plan a visit</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav">Menu</button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mnav" aria-label="Main" hidden><a href="visit.html">Visit</a><a href="about.html">About</a><a href="staff.html">Staff</a><a href="membership.html">Next Steps</a><a href="ministries.html">Ministries</a><a href="missions.html">Missions</a><a href="sermons.html">Sermons</a><a href="watch.html" aria-current="page">Watch</a><a href="give.html">Give</a></nav>
+</header>
+<main>
+
+<section>
+  <div class="wrap">
+    <div class="head"><p class="label" id="watch-label">Watch</p><h1 class="big">Worship with us online</h1>
+      <p>We stream worship live every Sunday at 10:45 a.m. Between Sundays, catch up on recent sermons below.</p></div>
+    <div class="player"><iframe id="watch-frame" title="Gentian Baptist Church on YouTube" src="https://www.youtube.com/embed/videoseries?list=UUsuBPPzedTydeqPRyC8hR4g" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <div class="row" style="margin-top:1.5rem">
+      <a class="pill solid" id="watch-yt" href="https://www.youtube.com/@GentianBaptistChurch/videos">Open on YouTube</a>
+      <a class="pill" href="sermons.html">Sermon series</a>
+      <a class="pill" href="visit.html">Join us in person</a>
+    </div>
+  </div>
+</section>
+<div class="cta-band"><div class="wrap"><div><h2>Watching from home?</h2><p>We'd love to hear from you. Let us know you joined and how we can pray for you.</p></div><div class="row"><a class="pill solid" href="https://gentian.churchcenter.com/people/forms/552086">Next Steps form</a></div></div></div>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="img/logo.png" alt="Gentian Baptist Church">
+      <p>3853 Gentian Blvd<br>Columbus, GA 31907</p>
+      <p style="margin-top:.6rem">gbc@gentianchurch.org<br>(706) 561-5313</p>
+    </div>
+    <div>
+      <h4>Sundays</h4>
+      <ul><li>9:30 a.m. Small groups</li><li>10:45 a.m. Worship</li></ul>
+      <h4 style="margin-top:1.2rem">Wednesdays</h4>
+      <ul><li>6:45 p.m. Prayer Meeting, Students &amp; Kidz</li></ul>
+    </div>
+    <div>
+      <h4>Follow along</h4>
+      <ul>
+        <li><a href="https://www.youtube.com/@GentianBaptistChurch">YouTube</a></li>
+        <li><a href="https://www.facebook.com/gentianchurch">Facebook</a></li>
+        <li><a href="https://www.instagram.com/gentian_church">Instagram</a></li>
+        <li><a href="https://www.instagram.com/gentianstudents">Gentian Students</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){var b=document.querySelector('.menu-btn'),n=document.getElementById('mnav');
+if(b&&n){b.addEventListener('click',function(){var o=n.hidden;n.hidden=!o;b.setAttribute('aria-expanded',String(o));b.textContent=o?'Close':'Menu';});}})();
+</script>
+<script>
+(function(){
+  // Sunday 10:30 a.m.–12:30 p.m. Eastern: show the live stream; otherwise recent uploads.
+  var parts = new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+  var g = function(t){ return (parts.find(function(x){return x.type===t;})||{}).value; };
+  var mins = (parseInt(g('hour'),10)%24)*60 + parseInt(g('minute'),10);
+  if (g('weekday')==='Sun' && mins>=630 && mins<=750) {
+    document.getElementById('watch-frame').src='https://www.youtube.com/embed/live_stream?channel=UCsuBPPzedTydeqPRyC8hR4g&autoplay=1&mute=1';
+    document.getElementById('watch-label').textContent='Live now';
+    document.getElementById('watch-yt').href='https://www.youtube.com/@GentianBaptistChurch/live';
+  }
+})();
+</script>
+</body>
+</html>
