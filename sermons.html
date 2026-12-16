@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Sermons | Gentian Baptist Church, Columbus GA</title>
-<meta name="description" content="Watch sermons from Gentian Baptist Church in Columbus, Georgia. We preach through books of the Bible, passage by passage.">
+<meta name="description" content="Watch Gentian Baptist Church live every Sunday at 10:45 a.m., or catch up on sermons from our church in Columbus, Georgia. We preach through books of the Bible, passage by passage.">
 <link rel="canonical" href="https://www.gentianchurch.org/sermons.html">
 <meta name="theme-color" content="#2A643D">
 <link rel="apple-touch-icon" href="img/cross.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Gentian Baptist Church">
 <meta property="og:title" content="Sermons | Gentian Baptist Church, Columbus GA">
-<meta property="og:description" content="Watch sermons from Gentian Baptist Church in Columbus, Georgia. We preach through books of the Bible, passage by passage.">
+<meta property="og:description" content="Watch Gentian Baptist Church live every Sunday at 10:45 a.m., or catch up on sermons from our church in Columbus, Georgia. We preach through books of the Bible, passage by passage.">
 <meta property="og:url" content="https://www.gentianchurch.org/sermons.html">
 <meta property="og:image" content="https://www.gentianchurch.org/img/share.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -24,13 +24,13 @@
 <header class="top">
   <div class="wrap">
     <a class="logo" href="index.html"><img src="img/logo.png" alt="Gentian Baptist Church home"></a>
-    <nav class="links" aria-label="Main"><a href="visit.html">Visit</a><a href="about.html">About</a><a href="staff.html">Staff</a><a href="membership.html">Next Steps</a><a href="ministries.html">Ministries</a><a href="missions.html">Missions</a><a href="sermons.html" aria-current="page">Sermons</a><a href="watch.html">Watch</a><a href="give.html">Give</a></nav>
+    <nav class="links" aria-label="Main"><a href="visit.html">Visit</a><a href="about.html">About</a><a href="staff.html">Staff</a><a href="membership.html">Next Steps</a><a href="ministries.html">Ministries</a><a href="missions.html">Missions</a><a href="sermons.html" aria-current="page">Sermons</a><a href="give.html">Give</a></nav>
     <div class="row" style="align-items:center">
       <a class="pill solid head-cta" href="visit.html">Plan a visit</a>
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav">Menu</button>
     </div>
   </div>
-  <nav class="mobile-nav" id="mnav" aria-label="Main" hidden><a href="visit.html">Visit</a><a href="about.html">About</a><a href="staff.html">Staff</a><a href="membership.html">Next Steps</a><a href="ministries.html">Ministries</a><a href="missions.html">Missions</a><a href="sermons.html" aria-current="page">Sermons</a><a href="watch.html">Watch</a><a href="give.html">Give</a></nav>
+  <nav class="mobile-nav" id="mnav" aria-label="Main" hidden><a href="visit.html">Visit</a><a href="about.html">About</a><a href="staff.html">Staff</a><a href="membership.html">Next Steps</a><a href="ministries.html">Ministries</a><a href="missions.html">Missions</a><a href="sermons.html" aria-current="page">Sermons</a><a href="give.html">Give</a></nav>
 </header>
 <main>
 <div class="photo-hero">
@@ -39,10 +39,21 @@
     <p class="label">Sermons</p>
     <h1 class="big">Open the Bible with us</h1>
     <p class="lede">We preach through books of the Bible, passage by passage, so that we follow Jesus' ways and not our own.</p>
-    <div class="row"><a class="pill solid" href="https://www.youtube.com/@GentianBaptistChurch">Watch on YouTube</a></div>
+    <div class="row"><a class="pill solid" href="#watch">Watch live or recent</a><a class="pill light" href="#series">Sermon series</a></div>
   </div>
 </div>
-<section>
+<section id="watch">
+  <div class="wrap">
+    <div class="head"><p class="label" id="watch-label">Watch</p><h2 class="big">Worship with us online</h2>
+      <p>We stream worship live every Sunday at 10:45 a.m. Between Sundays, catch up on recent sermons below.</p></div>
+    <div class="player"><iframe id="watch-frame" title="Gentian Baptist Church on YouTube" src="https://www.youtube.com/embed/videoseries?list=UUsuBPPzedTydeqPRyC8hR4g" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <div class="row" style="margin-top:1.5rem">
+      <a class="pill solid" id="watch-yt" href="https://www.youtube.com/@GentianBaptistChurch/videos">Open on YouTube</a>
+      <a class="pill" href="visit.html">Join us in person</a>
+    </div>
+  </div>
+</section>
+<section class="sage">
   <div class="wrap">
     <div class="head"><p class="label">Start here</p><h2 class="big">Who we are</h2>
       <p>Three sermons that explain where Gentian is going and why.</p></div>
@@ -53,7 +64,7 @@
     </div>
   </div>
 </section>
-<section class="sage">
+<section id="series">
   <div class="wrap">
     <div class="head"><p class="label">Sunday series</p><h2 class="big">What we've studied</h2>
       <p>Open a series to watch any sermon in it.</p></div>
@@ -99,5 +110,18 @@
 if(b&&n){b.addEventListener('click',function(){var o=n.hidden;n.hidden=!o;b.setAttribute('aria-expanded',String(o));b.textContent=o?'Close':'Menu';});}})();
 </script>
 
+<script>
+(function(){
+  // Sunday 10:30 a.m.–12:30 p.m. Eastern: show the live stream; otherwise recent uploads.
+  var parts = new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+  var g = function(t){ return (parts.find(function(x){return x.type===t;})||{}).value; };
+  var mins = (parseInt(g('hour'),10)%24)*60 + parseInt(g('minute'),10);
+  if (g('weekday')==='Sun' && mins>=630 && mins<=750) {
+    document.getElementById('watch-frame').src='https://www.youtube.com/embed/live_stream?channel=UCsuBPPzedTydeqPRyC8hR4g&autoplay=1&mute=1';
+    document.getElementById('watch-label').textContent='Live now';
+    document.getElementById('watch-yt').href='https://www.youtube.com/@GentianBaptistChurch/live';
+  }
+})();
+</script>
 </body>
 </html>
