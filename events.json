@@ -9,6 +9,21 @@
   },
   "events": [
     {
+      "id": "calendar-family-night-2026-12-16",
+      "title": "Family Night: Christmas Breakfast for Dinner",
+      "when": "Wednesday, Dec 16, 6:30 p.m.",
+      "where": null,
+      "audience": "Whole Church",
+      "body": "Potluck style — bring a breakfast dish to share!",
+      "respond": null,
+      "contact": null,
+      "image": "img/announcements/calendar-family-night-2026-12-16.jpg",
+      "image_alt": "Graphic for Family Night: Christmas Breakfast for Dinner",
+      "link": null,
+      "show_until": "2026-12-16",
+      "source_id": "calendar-family-night-2026-12-16"
+    },
+    {
       "id": "christmas-toy-drive-and-serve-day-26",
       "title": "Christmas Toy Drive and Serve Day",
       "when": "Starting Sunday, November 29, 2026",
