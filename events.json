@@ -1,27 +1,27 @@
 {
-  "updated_from": "Bulletin for Sunday 2026-12-13 (approved)",
+  "updated_from": "Bulletin for Sunday 2026-12-20 (approved)",
   "this_sunday": {
-    "date": "2026-12-13",
-    "title": "As Complete People of God...",
-    "passage": "Col 4:7-18",
-    "preacher": "Dylan",
-    "series": "Colossians"
+    "date": "2026-12-20",
+    "title": "Will We Wait for Jesus?",
+    "passage": "Romans 8:18-25",
+    "preacher": "Dylan Sanders",
+    "series": "Christmas 2026"
   },
   "events": [
     {
-      "id": "calendar-family-night-2026-12-16",
-      "title": "Family Night: Christmas Breakfast for Dinner",
-      "when": "Wednesday, Dec 16, 6:30 p.m.",
-      "where": null,
-      "audience": null,
-      "body": "Potluck style — bring a breakfast dish to share!",
-      "respond": null,
-      "contact": null,
-      "image": "img/announcements/calendar-family-night-2026-12-16.jpg",
-      "image_alt": "Graphic for Family Night: Christmas Breakfast for Dinner",
+      "id": "upcoming-youth-events-21",
+      "title": "Upcoming Youth Events",
+      "when": "Multiple dates through December — see the flyer",
+      "where": "Mostly at church",
+      "audience": "Youth (6-12)",
+      "body": "This is a list of upcoming Youth Events.  Please reach out to Anthony or Kenna for any questions or further details.",
+      "respond": "No sign up needed",
+      "contact": "Anthony Arrington - text or call",
+      "image": "img/announcements/upcoming-youth-events-21.jpg",
+      "image_alt": "Graphic for Upcoming Youth Events",
       "link": null,
-      "show_until": "2026-12-16",
-      "source_id": "calendar-family-night-2026-12-16"
+      "show_until": "2026-12-31",
+      "source_id": "21"
     },
     {
       "id": "christmas-toy-drive-and-serve-day-26",
@@ -35,21 +35,8 @@
       "image": "img/announcements/christmas-toy-drive-and-serve-day-26.jpg",
       "image_alt": "Graphic for Christmas Toy Drive and Serve Day",
       "link": null,
-      "show_until": "2026-12-19"
-    },
-    {
-      "id": "upcoming-youth-events-21",
-      "title": "Upcoming Youth Events",
-      "when": "Multiple dates through December — see the flyer",
-      "where": "Mostly at church",
-      "audience": "Youth (6-12)",
-      "body": "This is a list of upcoming Youth Events.  Please reach out to Anthony or Kenna for any questions or further details.",
-      "respond": "No sign up needed",
-      "contact": "Anthony Arrington - text or call",
-      "image": "img/announcements/upcoming-youth-events-21.jpg",
-      "image_alt": "Graphic for Upcoming Youth Events",
-      "link": null,
-      "show_until": "2026-12-31"
+      "show_until": "2026-12-19",
+      "source_id": "26"
     }
   ]
 }
