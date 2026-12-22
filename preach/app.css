@@ -256,3 +256,15 @@ body[data-v=empty] #one,body[data-v=empty] .has{display:none}body:not([data-v=em
 html{-webkit-text-size-adjust:100%}#list{padding-top:calc(18px + env(safe-area-inset-top,0px));padding-bottom:40px}
 #pick{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
 .stagebar .stx{gap:6px;margin:0}.u1{left:62.5%}.u2{left:87.5%}
+@font-face{font-family:Lexend;src:url(lexend.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url(grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
+body[data-stage] header.top{display:block!important;padding-top:env(safe-area-inset-top,0px)}body[data-v=one] header.top{display:none!important}
+header.top .wrap{max-width:920px;margin-inline:auto;padding-block:20px 16px;display:block}header.top h1{margin:0;color:#fff}header.top #asof{margin:10px 0 0;color:#E2B04A;font-size:14px}
+#list{padding-top:22px}
+.hero{display:block;width:100%;text-align:left;cursor:pointer;color:#fff;background:linear-gradient(120deg,#101A31,#14213D 60%,#1E2D4F);border:0;border-top:4px solid #E2B04A;border-radius:18px;padding:22px 24px 24px;margin:16px 0 8px;box-shadow:var(--shadow)}.hero[hidden]{display:none}
+.hero>span{display:block}.hero .hd{color:#E2B04A;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}.hero .ht{font-size:clamp(21px,4.4vw,30px);font-weight:700;line-height:1.25;margin:8px 0}.hero .hp{color:#C6CEE0;font-size:15px}.hero .hb{display:inline-block;margin-top:18px;background:#E2B04A;color:#14213D;font-weight:700;padding:11px 22px;border-radius:999px}
+body[data-v=one] .stagebar{position:sticky;background:linear-gradient(120deg,#101A31,#14213D 55%,#1E2D4F);border-bottom:3px solid #E2B04A;margin:0 calc(50% - 50vw) 20px;padding:calc(10px + env(safe-area-inset-top,0px)) max(16px,calc(50vw - 444px)) 12px}
+.stagebar .pthint,.stagebar .pprog .pr{color:#C6CEE0}.stagebar .pprog b{background:rgba(255,255,255,.16)}.stagebar .pprog i{background:#fff}.stagebar .pprog u{background:rgba(255,255,255,.6)}.stagebar .pprog #psBar{background:#E2B04A}.stagebar .pprog i.w{background:#F2C230}.stagebar .pprog i.l{background:#FF6B5E}
+.stagebar .seg,.stagebar .btn{background:transparent;border:1.5px solid rgba(255,255,255,.45)}.stagebar .segb,.stagebar .btn{color:#fff;background:transparent}
+.stagebar .ptclock{background:#fff;color:#14213D;border-color:#fff}.stagebar .ptclock.on{border-color:#E2B04A}.stagebar .ptclock.w{background:#F2C230;border-color:#F2C230;color:#2B2000}.stagebar .ptclock.l{background:#C62828;border-color:#fff;color:#fff}
+#other summary{cursor:pointer;font-weight:600}
