@@ -26,7 +26,7 @@ $('add').onclick=function(){$('pick').click()};
 $('pick').onchange=function(){var f=this.files[0],me=this;if(!f)return;say('Adding\u2026');f.text().then(function(x){return take(x,'That isn\u2019t a Saint Preach file. Choose Saint Preach.html.')}).catch(function(){say('Those sermons didn\u2019t save. Try again.')}).then(function(){me.value=''})};
 if(!(navigator.standalone||matchMedia('(display-mode: standalone)').matches))$('home').hidden=false;
 // ---- automatic updates: signs in to the church Microsoft account and reads one file from this app's own OneDrive folder. It never writes.
-var AUTH='https://login.microsoftonline.com/__TENANT__/oauth2/v2.0/',CID='__CLIENT__',SCOPE='Files.ReadWrite.AppFolder offline_access',BACK=location.origin+'/preach/',GR='https://graph.microsoft.com/v1.0/me/drive/special/approot',FILE='Saint%20Preach.html',acc={t:'',x:0},busy=false,last=0;
+var AUTH='https://login.microsoftonline.com/61601113-10a4-4d1e-8762-641f8aebbc34/oauth2/v2.0/',CID='1bbb7e28-6aed-47ee-8dc7-aaed9fc8c4d5',SCOPE='Files.ReadWrite.AppFolder offline_access',BACK=location.origin+'/preach/',GR='https://graph.microsoft.com/v1.0/me/drive/special/approot',FILE='Saint%20Preach.html',acc={t:'',x:0},busy=false,last=0;
 function lg(k){try{return localStorage.getItem('sp:'+k)||''}catch(e){return ''}}function lset(k,v){try{if(v)localStorage.setItem('sp:'+k,v);else localStorage.removeItem('sp:'+k)}catch(e){}}
 function b64u(u){var s='';u.forEach(function(c){s+=String.fromCharCode(c)});return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
 function rnd(){return b64u(crypto.getRandomValues(new Uint8Array(32)))}
