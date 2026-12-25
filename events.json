@@ -1,5 +1,5 @@
 {
-  "updated_from": "Bulletin for Sunday 2026-12-20 (approved)",
+  "updated_from": "Bulletin for Sunday 2026-12-27 (approved)",
   "this_sunday": {
     "date": "2026-12-20",
     "title": "Will We Wait for Jesus?",
@@ -22,21 +22,6 @@
       "link": null,
       "show_until": "2026-12-31",
       "source_id": "21"
-    },
-    {
-      "id": "christmas-toy-drive-and-serve-day-26",
-      "title": "Christmas Toy Drive and Serve Day",
-      "when": "Starting Sunday, November 29, 2026",
-      "where": "Gentian for collection, the CBA for our serve day",
-      "audience": "Whole Church",
-      "body": "Starting Sunday, Nov 29, bring toys to church for our Christmas Toy Drive, and we’ll deliver every one to the Columbus Baptist Association for their Christmas Toy Shop. Then join us to serve at the Toy Shop on Saturday, Dec 19, from 9 a.m. to about 2 p.m.; lunch is provided.",
-      "respond": null,
-      "contact": "Dylan Sanders",
-      "image": "img/announcements/christmas-toy-drive-and-serve-day-26.jpg",
-      "image_alt": "Graphic for Christmas Toy Drive and Serve Day",
-      "link": null,
-      "show_until": "2026-12-19",
-      "source_id": "26"
     }
   ]
 }
