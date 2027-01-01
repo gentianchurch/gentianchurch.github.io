@@ -1,5 +1,5 @@
 {
-  "updated_from": "Bulletin for Sunday 2026-12-27 (approved)",
+  "updated_from": "Bulletin for Sunday 2027-01-03 (approved)",
   "this_sunday": {
     "date": "2026-12-20",
     "title": "Will We Wait for Jesus?",
@@ -22,6 +22,21 @@
       "link": null,
       "show_until": "2026-12-31",
       "source_id": "21"
+    },
+    {
+      "id": "souper-bowl-28",
+      "title": "Souper Bowl",
+      "when": "Sundays in January",
+      "where": "Your Sunday School class at Gentian",
+      "audience": "Whole Church",
+      "body": "Gentian's Souper Bowl is starting in January, with our Sunday School classes competing to bring in the most food for Mission Columbus to give to families in need! Bring soup, crackers, chili, sugar, flour, grits or other pantry food to your class on Sunday mornings and help your team win.",
+      "respond": "Bring food to your Sunday School class. No signup needed.",
+      "contact": "Odell Jones",
+      "image": "img/announcements/souper-bowl-28.jpg",
+      "image_alt": "Graphic for Souper Bowl",
+      "link": null,
+      "show_until": "2027-01-24",
+      "source_id": "28"
     }
   ]
 }
