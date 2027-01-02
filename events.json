@@ -9,21 +9,6 @@
   },
   "events": [
     {
-      "id": "upcoming-youth-events-21",
-      "title": "Upcoming Youth Events",
-      "when": "Multiple dates through December — see the flyer",
-      "where": "Mostly at church",
-      "audience": "Youth (6-12)",
-      "body": "This is a list of upcoming Youth Events.  Please reach out to Anthony or Kenna for any questions or further details.",
-      "respond": "No sign up needed",
-      "contact": "Anthony Arrington - text or call",
-      "image": "img/announcements/upcoming-youth-events-21.jpg",
-      "image_alt": "Graphic for Upcoming Youth Events",
-      "link": null,
-      "show_until": "2026-12-31",
-      "source_id": "21"
-    },
-    {
       "id": "souper-bowl-28",
       "title": "Souper Bowl",
       "when": "Sundays in January",
